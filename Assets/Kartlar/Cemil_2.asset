@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0459ff7b2ed748b3773da3841d51c, type: 3}
+  m_Name: Cemil_2
+  m_EditorClassIdentifier: Assembly-CSharp::TeslimatKarti
+  musteri: Bakkal Cemil
+  metin: "Motor t\u0131k\u0131rd\u0131yor gibi. Arkada \xE7\u0131rak var, bir baks\u0131n m\u0131? 40 lira, dostlu\u011Funa."
+  evetCevabi: "Baks\u0131n abi"
+  evet:
+    para: -40
+    sureBonusu: -3
+    hasar: -4
+    sonuc: "\xC7\u0131rak: \"Abi bu bujiyi kim takt\u0131 ya?\" Motor tamir."
+  hayirCevabi: Gerek yok abi
+  hayir:
+    para: 0
+    sureBonusu: 0
+    hasar: 1
+    sonuc: "Cemil: \"T\u0131k\u0131rt\u0131 kendi kendine ge\xE7mez, benden s\xF6ylemesi.\""

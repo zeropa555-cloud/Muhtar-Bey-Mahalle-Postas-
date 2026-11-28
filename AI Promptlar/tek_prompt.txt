@@ -1,0 +1,13 @@
+TEK PROMPT - Gelistirme ekrani gorselleri (kart zemini + 4 ikon tek sayfada)
+Yukle: 00_stil_karti.png + sayfa_yerlesim.png
+Cikan gorseli bana gonder, ben kesip Assets/Art/UI/Gelistirme/ altina koyarim.
+------------------------------------------------------------
+Create ONE game UI asset sheet (landscape 1536x1024 PNG) for the end-of-day upgrade screen of a 2D delivery game set in an old Istanbul neighborhood. Place exactly 5 separate items, each inside its own numbered box of the attached layout image (same positions and sizes), with empty space between them:
+1 (big left box): an EMPTY upgrade card frame, portrait 2:3: cream paper panel, thick brick-red border, slightly rounded corners, small teal Turkish-tile ornaments in the four corners, a slightly darker cream square area in the top third. Nothing written on it, no icon, no symbols.
+2: icon of a steel wrench crossed over a small red scooter engine with a little yellow spark (faster scooter).
+3: icon of a navy-blue scooter helmet with a mustard-yellow stripe and a small teal shield badge on its side (tougher scooter).
+4: icon of a red tea thermos flask next to a tulip-shaped Turkish tea glass of dark red tea with two small steam lines (stronger tea boost).
+5: icon of a cream envelope with a big friendly smile drawn on it, sitting on a small pile of gold coins (bigger tips).
+The four icons: same size, slight 3/4 view, each filling about 80% of its box, centered.
+Style: match the attached style sheet exactly: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image; use it only for positions. No text, no letters, no logos, no cast shadows anywhere.

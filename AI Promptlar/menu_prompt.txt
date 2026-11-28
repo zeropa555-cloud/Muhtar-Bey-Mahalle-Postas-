@@ -1,0 +1,11 @@
+TEK PROMPT - Ana menu gorselleri (motor yan gorunus, marti 2 kare, baslik amblemi)
+Yukle: menu_yerlesim.png + STIL_A_postaci_nuri.png + 00_stil_karti.png + chatgpt_hud_sayfasi.png + menu_onizleme.png
+Cikan gorseli bana gonder, ben kesip Assets/Art/Menu/ altina koyarim (motor_yan, kus_1, kus_2, logo_amblem).
+------------------------------------------------------------
+Create ONE game asset sheet (landscape 1536x1024 PNG) for the animated main menu of the same 2D delivery game as the attached style sheet and HUD sheet (old Istanbul neighborhood at sunset, see the attached menu preview). Match their look exactly. Place exactly 4 separate items, each inside its own numbered box of the attached layout image, with empty space between them:
+1: a small red delivery scooter seen exactly from the SIDE, facing RIGHT, with a mustard-yellow mail crate on the back, ridden by Postaci Nuri from the attached character image (navy postman cap with mustard band, light-blue shirt, brown shoulder bag), leaning slightly forward, happy. Full side profile, both wheels visible, wheels touching the bottom of the box.
+2: a white seagull flying to the LEFT, side view, wings UP.
+3: the SAME seagull, same size and position, wings DOWN (second animation frame).
+4: an EMPTY wide title emblem for the game logo: a navy-blue horizontal banner with a mustard-yellow border and brick-red folded ribbon ends, a small red scooter ornament on the left end and a cream envelope with a red wax seal on the right end. The middle must be EMPTY and calm (the game title text will be placed there).
+Style: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image; use it only for positions. No text, no letters, no logos, no cast shadows anywhere.

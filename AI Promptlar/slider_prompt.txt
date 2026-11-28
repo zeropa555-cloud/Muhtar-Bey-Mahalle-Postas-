@@ -1,0 +1,12 @@
+TEK PROMPT - Ses kaydiricilari (ray, dolgu, muhur tutamak, muzik ve efekt ikonu)
+Yukle: slider_yerlesim.png + chatgpt_hud_sayfasi.png + esc_menu_ekran.png
+Cikan gorseli bana gonder, ben kesip Assets/Art/UI/Hud/ altina koyarim (kaydirici_ray, kaydirici_dolgu, kaydirici_tutamak, ikon_muzik, ikon_efekt).
+------------------------------------------------------------
+Create ONE game UI asset sheet (landscape 1536x1024 PNG) with volume slider parts for the pause menu of the same 2D delivery game as the attached HUD sheet and screenshot (old Istanbul neighborhood, cream paper panel with brick-red border). Match the HUD sheet style exactly. Place exactly 5 separate items, each inside its own numbered box of the attached layout image, with empty space between them:
+1: an EMPTY slider track: a long thin horizontal bar (ratio about 10:1) with small 45-degree chamfered corners, a mustard-yellow faceted border and a dark navy-blue flat inner channel, like a slimmer version of the long bar in the HUD sheet. Nothing inside the channel.
+2: the slider FILL: a long horizontal bar with exactly the shape and size of the dark inner channel of item 1 (the dark shape in box 2 of the layout), fresh green (#6CC04A family), a lighter facet on the top half, a darker facet on the bottom half, a thin bright highlight line near the top edge. No border around it.
+3: the slider HANDLE: a round brick-red wax seal (postal stamp seal), faceted, with a slightly wavy edge and a small cream envelope symbol pressed in the middle, seen straight from the front.
+4: a music icon: a small teal faceted saz (Turkish long-neck lute) crossed with a cream music note.
+5: a sound effects icon: a mustard-yellow faceted bicycle bell seen from the front with two small sound arcs on the right.
+Style: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image; use it only for positions. No text, no letters, no cast shadows anywhere.

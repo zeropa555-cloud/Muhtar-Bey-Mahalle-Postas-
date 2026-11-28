@@ -1,0 +1,14 @@
+TEK PROMPT - HUD + buton gorselleri (7 parca tek sayfada)
+Yukle: 00_stil_karti.png + hud_yerlesim.png + chatgpt_gelistirme_sayfasi.png (once urettigin kart/ikon sayfasi)
+Cikan gorseli bana gonder, ben kesip Assets/Art/UI/Hud/ altina koyarim.
+------------------------------------------------------------
+Create ONE game UI asset sheet (landscape 1536x1024 PNG) for the HUD of the same 2D delivery game as the attached card and icon sheet (old Istanbul neighborhood). Match that sheet's look exactly. Place exactly 7 separate items, each inside its own numbered box of the attached layout image (same positions and proportions), with empty space between them:
+1: an EMPTY wide game button, brick-red with a lighter red top facet, rounded corners, thin cream inner border. No text on it.
+2: the same button shape in olive-green with a lighter green top facet and thin cream inner border. No text on it.
+3: an EMPTY small wide plaque for numbers: dark navy-blue panel with a mustard-yellow border and rounded corners. No text on it.
+4: an EMPTY long horizontal ribbon banner: cream paper strip with brick-red folded ribbon ends on the left and right, small teal Turkish-tile dots near the ends. Plain cream in the middle (text will go there). No text on it.
+5: a small icon: a short stack of gold coins (money).
+6: a small icon: a mustard-yellow alarm clock with navy hands.
+7: an EMPTY horizontal health bar frame: on the left end a round navy badge with a small red delivery scooter seen from the side inside it; attached to its right, a long rounded bar frame with a mustard-yellow border and a dark, EMPTY inner track (the game will draw the fill). No text, no numbers.
+Style: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey. Buttons, plaque, banner and bar frame must be perfectly straight and symmetric (they will be stretched in the game).
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image; use it only for positions. No text, no letters, no logos, no cast shadows anywhere.

@@ -1,0 +1,7 @@
+TEK PROMPT - Muhtar Bey kart arka plani
+Yukle: kart_yerlesim.png + chatgpt_gelistirme_sayfasi.png + chatgpt_hud_sayfasi.png
+------------------------------------------------------------
+Create an EMPTY landscape dialogue card for the same 2D delivery game as the attached card and HUD sheets (old Istanbul neighborhood). Match their look exactly. One single card, ratio 5:3, filling the box of the attached layout image edge to edge (landscape 1536x1024 PNG, card centered).
+The card: cream paper panel with a thick brick-red border, small 45-degree chamfered corners like the attached upgrade card, small teal Turkish-tile ornaments in the four corners, a slim slightly darker cream header band across the top inside the border. Everything else plain cream (the game puts a character portrait, text and two buttons on it).
+Style: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: brick red, teal, cream, mustard yellow, navy blue.
+Completely empty: no text, no letters, no portrait, no buttons, no icons, no numbers. Do NOT draw the labels or guide lines from the layout image. Transparent background outside the card (if not possible: plain flat light grey). No cast shadows.

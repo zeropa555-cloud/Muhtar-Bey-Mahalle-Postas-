@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0459ff7b2ed748b3773da3841d51c, type: 3}
+  m_Name: Cemil_1
+  m_EditorClassIdentifier: Assembly-CSharp::TeslimatKarti
+  musteri: Bakkal Cemil
+  metin: "Veresiye defterini Rasim'e u\u011Fratsana, borcunu bir g\xF6rs\xFCn. Ekmek param\u0131z bu!"
+  evetCevabi: "U\u011Frat\u0131r\u0131m abi"
+  evet:
+    para: 30
+    sureBonusu: -4
+    hasar: 0
+    sonuc: "Cemil: \"Helal! Rasim'in surat\u0131n\u0131 sonra anlat\u0131rs\u0131n.\""
+  hayirCevabi: "Ben postac\u0131y\u0131m abi"
+  hayir:
+    para: -5
+    sureBonusu: 0
+    hasar: 0
+    sonuc: "Cemil: \"Postac\u0131ym\u0131\u015F... Ekme\u011Fe zam geldi o zaman.\""

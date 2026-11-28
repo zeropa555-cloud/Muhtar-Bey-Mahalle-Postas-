@@ -1,0 +1,10 @@
+TEK PROMPT - Can cubugu dolgusu (yesil / sari / kirmizi)
+Yukle: can_cubugu.png + dolgu_yerlesim.png + chatgpt_hud_sayfasi.png
+Cikan gorseli bana gonder, ben kesip Assets/Art/UI/Hud/ altina koyarim (can_dolgu_yesil / _sari / _kirmizi).
+------------------------------------------------------------
+Create ONE game UI asset sheet (landscape 1536x1024 PNG) with 3 health bar FILLS for the attached health bar frame (same game, same style as the attached HUD sheet). Each fill must EXACTLY match the dark inner track of the frame: the dark shapes in the attached layout image show the exact shape and position of each fill (long horizontal bar, ratio about 12.8:1, small 45-degree chamfered corners). Fill each dark shape completely, edge to edge, nothing outside it:
+1 (top): green fill (#6CC04A family),
+2 (middle): mustard-yellow fill (#F2B630 family),
+3 (bottom): brick-red fill (#D2452E family).
+All three identical in design, only the color changes: flat low-poly faceted, a lighter facet on the top half and a darker facet on the bottom half, a thin bright highlight line near the top edge, and a few subtle diagonal facet bands along the length (evenly spaced, so the bar can be cut at any point). No outlines, no gradients, no texture, no border or frame around the fill (the frame already exists).
+Transparent background (if not possible: plain flat light grey). Do NOT draw the labels from the layout image. No text, no letters, no icons, no cast shadows.

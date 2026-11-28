@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0459ff7b2ed748b3773da3841d51c, type: 3}
+  m_Name: Ayse_2
+  m_EditorClassIdentifier: Assembly-CSharp::TeslimatKarti
+  musteri: Ayse Teyze
+  metin: "Bu kavanozlar torunuma gidecek, i\xE7i re\xE7el. Yolun \xFCst\xFCyse g\xF6t\xFCr\xFCver?"
+  evetCevabi: "G\xF6t\xFCr\xFCr\xFCm teyze"
+  evet:
+    para: 35
+    sureBonusu: -5
+    hasar: 0
+    sonuc: "Ay\u015Fe Teyze: \"K\u0131r\u0131l\u0131rsa bilmem ha, ona g\xF6re!\""
+  hayirCevabi: Kargoya ver teyze
+  hayir:
+    para: 0
+    sureBonusu: 0
+    hasar: 0
+    sonuc: "Ay\u015Fe Teyze: \"Kargo mu? O paraya bir kavanoz daha yapar\u0131m!\""

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0459ff7b2ed748b3773da3841d51c, type: 3}
+  m_Name: Selma_2
+  m_EditorClassIdentifier: Assembly-CSharp::TeslimatKarti
+  musteri: Eczaci Selma
+  metin: "Motorunuz vuruk vuruk olmu\u015F. Biraz yava\u015F gidin, rica ediyorum."
+  evetCevabi: "Hakl\u0131s\u0131n\u0131z"
+  evet:
+    para: 0
+    sureBonusu: -4
+    hasar: -1
+    sonuc: "Selma: \"Yava\u015F giden ge\xE7 kal\u0131r ama sa\u011F kal\u0131r.\" Bir darbe gitti."
+  hayirCevabi: "Postac\u0131y\u0131m abla"
+  hayir:
+    para: 0
+    sureBonusu: 0
+    hasar: 0
+    sonuc: "Selma: \"Sonra gelip yara band\u0131 istemeyin, s\xF6yledim.\""

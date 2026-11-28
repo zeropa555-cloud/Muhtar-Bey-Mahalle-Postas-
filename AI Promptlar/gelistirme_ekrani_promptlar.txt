@@ -1,0 +1,49 @@
+MUHTAR BEY: MAHALLE POSTASI - Gün sonu geliştirme ekranı / ChatGPT görsel promptları
+Hepsini AYNI ChatGPT sohbetinde üret (stil tutarlı kalsın). Her prompt'ta "Yükle" satırındaki dosyaları ekle.
+Çıkan PNG'leri şuraya, TAM bu adlarla koy:  Assets/Art/UI/Gelistirme/
+Sonra Unity'de: Mahalle Postası -> Sahneyi Kur  (boş yuvalara otomatik takılır)
+Arka plan saydam gelmezse: SpriteCook/Adobe ile arka planı sil ya da bana gönder.
+
+============================================================
+1. ARKA PLAN  ->  gun_sonu_arka.png
+Yükle: 00_stil_karti.png + STIL_C_mahalle_sahnesi.png + ekran_yerlesim.png
+------------------------------------------------------------
+A wide background illustration for the end-of-day upgrade screen of a 2D delivery game set in an old Istanbul neighborhood. Front view (not top-down) of a small neighborhood scooter repair shop at sunset: half-open rolling shutter, tools hanging on a pegboard, a red delivery scooter with a mustard-yellow mail crate parked at the left, a tulip-shaped tea glass on a small stool, string lights, a wooden bay-window (cumba) house at the right edge, warm orange-pink evening sky with a few soft clouds.
+Composition: keep the middle 70% of the image calm, dark and low in detail, because four UI cards and a title will cover it (see the attached layout image). Put the interesting details only at the far left and right edges and along the top.
+Style: match the attached style images exactly: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey. No text, no letters, no logos, no people. Landscape 1536x1024 PNG.
+Use the layout image ONLY for composition (where things are free). Do NOT draw the cards, buttons or any text from it.
+
+============================================================
+2. KART ZEMİNİ  ->  kart_zemin.png
+Yükle: 00_stil_karti.png + ekran_yerlesim.png
+------------------------------------------------------------
+An empty upgrade card frame for a game UI, portrait. Cream paper panel with a thick brick-red border, slightly rounded corners and small teal Turkish-tile ornaments in the four corners. A slightly darker cream square area in the top third where an icon will sit. Below it the card is plain cream (text will be placed there by the game).
+Style: flat low-poly faceted like the attached style sheet, NO outlines, no gradients, no texture. Completely empty: no text, no icons, no symbols, no numbers. The card fills the whole canvas edge to edge; transparent background outside the rounded corners. Portrait 1024x1536 PNG.
+
+============================================================
+3. İKON: MOTOR AYARI  ->  ikon_motor.png
+Yükle: 00_stil_karti.png
+------------------------------------------------------------
+A game UI upgrade icon: a steel wrench crossed over a small red scooter engine with a little yellow spark, meaning "faster scooter".
+Style: match the attached style sheet exactly: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey. Single object, centered, filling about 80% of the canvas, slight 3/4 view. Transparent background, no text, no logos, no cast shadow. Square 1024x1024 PNG.
+
+============================================================
+4. İKON: SAĞLAM KASKO  ->  ikon_kasko.png
+Yükle: 00_stil_karti.png + ikon_motor.png (3'te üretilen)
+------------------------------------------------------------
+A game UI upgrade icon in the same style and size as the attached wrench icon: a navy-blue scooter helmet with a mustard-yellow stripe, and a small teal shield badge on its side, meaning "the scooter takes more hits".
+Same style rules: flat low-poly faceted, NO outlines, no gradients, no texture, same palette. Single object, centered, filling about 80% of the canvas, slight 3/4 view. Transparent background, no text, no logos, no cast shadow. Square 1024x1024 PNG.
+
+============================================================
+5. İKON: ÇAY TERMOSU  ->  ikon_cay.png
+Yükle: 00_stil_karti.png + ikon_motor.png
+------------------------------------------------------------
+A game UI upgrade icon in the same style and size as the attached wrench icon: a red tea thermos flask standing next to a tulip-shaped Turkish tea glass full of dark red tea, with two small steam lines, meaning "stronger tea boost".
+Same style rules: flat low-poly faceted, NO outlines, no gradients, no texture, same palette. Single object group, centered, filling about 80% of the canvas, slight 3/4 view. Transparent background, no text, no logos, no cast shadow. Square 1024x1024 PNG.
+
+============================================================
+6. İKON: GÜLER YÜZ  ->  ikon_bahsis.png
+Yükle: 00_stil_karti.png + ikon_motor.png
+------------------------------------------------------------
+A game UI upgrade icon in the same style and size as the attached wrench icon: a cream envelope with a big friendly smile drawn on it, sitting on a small pile of gold coins, meaning "customers give bigger tips".
+Same style rules: flat low-poly faceted, NO outlines, no gradients, no texture, same palette. Single object group, centered, filling about 80% of the canvas, slight 3/4 view. Transparent background, no text, no letters, no logos, no cast shadow. Square 1024x1024 PNG.

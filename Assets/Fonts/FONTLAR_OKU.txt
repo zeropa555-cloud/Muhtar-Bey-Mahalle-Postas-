@@ -1,0 +1,8 @@
+Dil fontlari (hepsi SIL Open Font License 1.1, Google Fonts):
+- Baloo2-Bold.ttf            : Latin diller (TR, EN, ES, PT, DE, FR, AZ)
+- MPLUSRounded1c-Bold-Mahalle: Rusca (Kiril) + Japonca   (M PLUS Rounded 1c Bold)
+- ZCOOLKuaiLe-Mahalle        : Cince (basitlestirilmis)  (ZCOOL KuaiLe)
+- Jua-Mahalle                : Korece                    (Jua)
+"-Mahalle" dosyalari kucultulmus (subset) surumlerdir: sadece oyundaki metinlerin harfleri + temel bloklar var.
+Cince/Japonca/Korece metne yeni karakter eklenirse o karakter fontta olmayabilir (kare cikar); o zaman Claude'a
+"fontlari yeniden kucult" de, ya da orijinal tam fontu Google Fonts'tan indirip ayni adla koy.

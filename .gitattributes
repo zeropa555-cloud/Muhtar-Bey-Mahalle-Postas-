@@ -1,0 +1,19 @@
+# Satir sonlari: metin dosyalari depoda LF, Windows'ta CRLF ile acilir
+* text=auto
+
+# Unity YAML dosyalari (sahne, prefab, asset): birlestirmede satir sonu bozulmasin
+*.unity  text eol=lf
+*.prefab text eol=lf
+*.asset  text eol=lf
+*.meta   text eol=lf
+*.mat    text eol=lf
+*.anim   text eol=lf
+*.controller text eol=lf
+*.cs     text diff=csharp
+
+# Ikili dosyalar
+*.png binary
+*.jpg binary
+*.wav binary
+*.ttf binary
+*.otf binary

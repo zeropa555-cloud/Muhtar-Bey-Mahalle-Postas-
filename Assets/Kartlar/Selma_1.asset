@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0459ff7b2ed748b3773da3841d51c, type: 3}
+  m_Name: Selma_1
+  m_EditorClassIdentifier: Assembly-CSharp::TeslimatKarti
+  musteri: Eczaci Selma
+  metin: "Ay\u015Fe Han\u0131m'\u0131n ilac\u0131 haz\u0131r, ak\u015Fama yeti\u015Fmesi laz\u0131m. Siz g\xF6t\xFCrebilir misiniz?"
+  evetCevabi: "Yeti\u015Ftiririm"
+  evet:
+    para: 35
+    sureBonusu: -4
+    hasar: 0
+    sonuc: "Selma: \"Sa\u011F olun. Ge\xE7 kal\u0131rsa arar\u0131m ama, s\xF6yleyeyim.\""
+  hayirCevabi: "Yar\u0131n getiririm"
+  hayir:
+    para: 0
+    sureBonusu: 0
+    hasar: 0
+    sonuc: "Selma: \"Gerek yok, d\xFCkkan\u0131 kapat\u0131nca kendim g\xF6t\xFCr\xFCr\xFCm.\""
