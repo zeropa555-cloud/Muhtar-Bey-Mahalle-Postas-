@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · DilYazisi.cs
+// Mekanik: Sahnedeki sabit bir yazıyı (düğme, başlık) seçili dile çevirir; dil değişince kendini
+//          yeniler.
+// Neden:   Her yazıya ayrı kod yazmadan sahnedeki tüm metinleri çevrilebilir yapmak için.
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

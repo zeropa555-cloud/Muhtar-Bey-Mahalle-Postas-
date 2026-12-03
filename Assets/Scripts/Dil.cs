@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · Dil.cs
+// Mekanik: Dil sistemi (11 dil): metinler Resources/ceviriler.txt tablosunda; ilk açılışta
+//          bilgisayarın diline bakılır, eksik hücrede Türkçesi gösterilir.
+// Neden:   Oyunu itch.io'da farklı ülkelerden oyunculara açmak için; Çince/Japonca için yedek
+//          fontlar da burada.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using System.Text;

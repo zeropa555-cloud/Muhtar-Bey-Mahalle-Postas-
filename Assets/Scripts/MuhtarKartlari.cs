@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · MuhtarKartlari.cs
+// Mekanik: Kendi eklediğimiz mekanik: teslimattan sonra kartı gösterir ve oyunu durdurur; A/sol =
+//          hayır, D/sağ = evet; sonucu uygular.
+// Neden:   Sürüş oyununa mahalle hikâyesi ve küçük kararlar eklemek; komşulara yardım etmek zaman
+//          kaybettirir ama ödül verir.
+// ============================================================================
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;

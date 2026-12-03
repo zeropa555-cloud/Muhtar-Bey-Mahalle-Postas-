@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · GunDongusu.cs
+// Mekanik: Kendi eklediğimiz mekanik: her gün 09:00-18:00 mesai; süre biterse ya da tüm koliler
+//          dağıtılırsa gün biter, kazanç cüzdana geçer. Her gün mesai ve teslim süreleri biraz
+//          daralır.
+// Neden:   Tek seferlik bir seviye yerine tekrar oynanır bir döngü ve yavaş artan zorluk için.
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

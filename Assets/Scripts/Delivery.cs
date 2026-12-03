@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · Delivery.cs
+// Mekanik: Koli alma ve teslim etme: koliyi alınca motorda taşınır, doğru müşteriye gelince teslim
+//          edilir.
+// Neden:   Kursun teslimat mekaniği; bizim sürümde teslimat, zaman/bahşiş sayacını ve Muhtar Bey
+//          kartını tetikliyor.
+// ============================================================================
+
 using UnityEngine;
 
 // Ders 23: Collision.cs -> Delivery.cs. Artık sadece çarpışma değil, teslimatı yönetiyor.

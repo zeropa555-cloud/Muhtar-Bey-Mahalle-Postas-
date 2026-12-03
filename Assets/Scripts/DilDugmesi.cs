@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · DilDugmesi.cs
+// Mekanik: 'DİL: Türkçe' düğmesi: her tıklamada sıradaki dile geçer.
+// Neden:   Ayarlar ve ESC menüsünde aynı düğmeyle dili değiştirebilmek için.
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

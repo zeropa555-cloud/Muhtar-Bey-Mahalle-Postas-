@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · TeslimatSayaci.cs
+// Mekanik: Kendi eklediğimiz mekanik: her koli bir müşteriye gider, süre mesafeye göre hesaplanır;
+//          erken teslim = bahşiş, geç kalırsan sadece taban ücret. Hedef oku müşteriyi gösterir.
+// Neden:   Kurstaki 'koliyi al, bırak' döngüsüne gerilim ve karar katmak için: hızlı mı gideyim,
+//          güvenli mi?
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

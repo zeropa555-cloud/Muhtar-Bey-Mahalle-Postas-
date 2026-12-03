@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · SesYoneticisi.cs
+// Mekanik: Tüm sesler tek yerden: koli, teslim, çarpma, çay, kart, satın alma; motor sesi hıza göre
+//          incelir. M = sesi aç/kapat.
+// Neden:   Diğer scriptler tek satırla ses çalsın (SesYoneticisi.Cal(Ses.Teslim)); sesler kodla
+//          üretildi, lisans derdi yok.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 

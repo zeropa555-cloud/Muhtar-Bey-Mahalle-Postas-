@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · GelistirmeDukkani.cs
+// Mekanik: Kendi eklediğimiz mekanik: gün sonu geliştirme ekranı; 4 kart (Motor Ayarı, Sağlam
+//          Kasko, Çay Termosu, Güler Yüz) tıkla ya da 1-4 ile alınır.
+// Neden:   Kazanılan paranın bir anlamı olsun ve oyuncu her gün biraz güçlensin diye (oyun döngüsü:
+//          dağıt → kazan → geliştir).
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;

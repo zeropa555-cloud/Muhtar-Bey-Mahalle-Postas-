@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · AnaMenu.cs
+// Mekanik: Ana menü: Oyna / Devam Et (gün ve cüzdan bilgisiyle), Nasıl Oynanır, Ayarlar (müzik,
+//          efekt, tam ekran), Yeni Oyun onayı, Çıkış (WebGL'de gizli).
+// Neden:   Kayıtlı oyuna dönmek ya da sıfırdan başlamak için; dil değişince yazılar yenilenir.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;

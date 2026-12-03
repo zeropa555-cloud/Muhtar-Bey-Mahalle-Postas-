@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · TeslimatKarti.cs
+// Mekanik: Kendi eklediğimiz mekanik: teslimattan sonra müşterinin isteğini soran Muhtar Bey kartı
+//          verisi (ScriptableObject): metin, evet/hayır etkileri (para, süre, motor hasarı).
+// Neden:   Kardeş oyunumuz Muhtar Bey: Mahalle Kararları'ndaki kart fikrini bu oyuna bağlamak;
+//          kartlar veri dosyası, yeni kart için kod gerekmiyor.
+// ============================================================================
+
 using UnityEngine;
 
 // Ek mekanik 2: Muhtar Bey kartı.

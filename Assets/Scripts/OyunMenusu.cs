@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · OyunMenusu.cs
+// Mekanik: Oyun içi duraklatma (ESC): devam et ya da ana menüye dön. Kart ya da gün sonu açıkken
+//          açılmaz.
+// Neden:   Oyuncunun istediği an durabilmesi için; yarıda bırakılan günün kazancı cüzdana geçmez.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;

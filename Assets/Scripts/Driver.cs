@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · Driver.cs
+// Mekanik: Posta motorunu sürme: ileri/geri (W/S), dönüş (A/D); çay gücüyle (boost) hızlanma,
+//          çarpınca yavaşlama ve motor hasarına göre hız kaybı.
+// Neden:   Udemy Delivery Dash kursunun temel sürüş mekaniği; hızlar Inspector'dan ayarlanır,
+//          hasarlı motor ve geliştirmeler hız çarpanı olarak eklendi.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;   // Ders 12: Keyboard sınıfı bu namespace'te
 using TMPro;                     // Ders 29: TextMeshPro (TMP_Text) bu namespace'te

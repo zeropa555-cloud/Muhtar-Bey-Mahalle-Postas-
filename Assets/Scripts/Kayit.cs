@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · Kayit.cs
+// Mekanik: Kalıcı kayıt: gün, cüzdan, geliştirme seviyeleri ve ayarlar PlayerPrefs'te tutulur.
+// Neden:   Oyun kapansa da ilerleme kalsın; geliştirmelerin etkisi tek yerden okunsun diye.
+// ============================================================================
+
 using UnityEngine;
 
 // Ek mekanik 4: kalıcı kayıt (cüzdan + geliştirmeler).

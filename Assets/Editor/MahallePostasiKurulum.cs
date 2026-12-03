@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · MahallePostasiKurulum.cs
+// Mekanik: Editör aracı (menü: Mahalle Postası → Sahneyi Kur): sahneyi, objeleri, component'leri,
+//          tag/layer'ları, mahalle haritasını, UI panellerini ve dil bağlantılarını otomatik kurar.
+// Neden:   Her dersin editör adımlarını tekrarlanabilir yapmak için: tek tuşla kurulur, tekrar
+//          basınca eksikleri ekler, elle yapılan ayarları ezmez.
+// ============================================================================
+
 using System;
 using UnityEditor;
 using UnityEditor.SceneManagement;

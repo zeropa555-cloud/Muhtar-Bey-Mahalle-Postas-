@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · MenuAnimasyon.cs
+// Mekanik: Ana menünün hareketli arka planı: parallax katmanlar, süzülen bulutlar, yoldan geçen
+//          motor, uçan kuş, nefes alan başlık.
+// Neden:   Animator kullanmadan, kodla canlı ve hafif bir menü; oyunun mahalle havasını ilk ekranda
+//          vermek için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;

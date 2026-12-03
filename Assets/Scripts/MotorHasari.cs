@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Postası · MotorHasari.cs
+// Mekanik: Kendi eklediğimiz mekanik: her çarpma bir darbe (çay gücüyle çarpınca 2); sınırda motor
+//          hasarlı görünür, duman çıkarır ve yavaşlar. Bazı kartlar tamir eder.
+// Neden:   Dikkatsiz sürüşün bir bedeli olsun diye; kurs sürümünde çarpmanın hiçbir sonucu yoktu.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
